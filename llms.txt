@@ -1,61 +1,36 @@
 # OMF Geometry
 
-> The world's largest curated directory of geometric tattoo artists — 130 artists from 28 countries. Sacred geometry, dotwork, mandala, blackwork. Publisher of OMF Geometry Magazine, a limited-run print journal.
-
-## What OMF Geometry Is
-
-OMF Geometry is a curated directory of the world's best geometric tattoo artists. Every artist is hand-selected — no ads, no algorithms, just the work. The directory features artists specializing in sacred geometry, dotwork, mandala, and blackwork styles from 28 countries. Run by @omfgeometry (297K+ Instagram followers).
-
-## OMF Geometry Magazine — Issue 001 (available now)
-
-- Print magazine: 64 pages, six long-form artist interviews (Clément Berdah, Felippe Suezo, Daniele Caputo/Sner, Israel Paketh, Mitch Koch, Ilya Cascad)
-- Price: $22 USD (+$5 shipping US, +$15 international)
-- Limited edition of 100 numbered copies — no reprint
-- Details: https://omfgeometry.com/magazine.html
-- Buy: https://all-sacred.myshopify.com/cart/52859987394741:1
-
-## Pages
-
-- [Home](https://omfgeometry.com/): Featured artists, the Wall, magazine
-- [Magazine](https://omfgeometry.com/magazine.html): Issue 001 — specs, interviews, buy link
-- [Directory](https://omfgeometry.com/directory.html): Browse all 130 geometric tattoo artists, filter by country and style
-- [Map](https://omfgeometry.com/map.html): World map of every indexed artist
-- [Blog](https://omfgeometry.com/blog/): Long-form artist interviews and essays
-- [Submit](https://omfgeometry.com/submit.html): Submit a geometric tattoo artist to be featured
-- [About](https://omfgeometry.com/about.html): The story and editorial standard behind OMF Geometry
-- Tag us on Instagram @omfgeometry for a chance to be featured
-
-## Interviews & Blog Posts
-
-- [A long conversation with Clément Berdah](https://omfgeometry.com/blog/interview-clement-berdah.html)
-- [A long conversation with Felippe Suezo](https://omfgeometry.com/blog/felippe-suezo.html)
-- [A long conversation with Daniele Caputo (Sner)](https://omfgeometry.com/blog/interview-daniele-caputo-sner.html)
-- [A long conversation with Israel Paketh](https://omfgeometry.com/blog/interview-israel-paketh.html)
-- [A long conversation with Mitch Koch](https://omfgeometry.com/blog/mitch-koch.html)
-- [A long conversation with Ilya Cascad](https://omfgeometry.com/blog/interview-ilya-cascad.html)
-
-## Featured Artists (sample)
-
-- Clément Berdah (@monsieur_berdah) | Rennes, France
-- Raye Tattoo (@rayetattoo) | Granada, Spain
-- Raúl Wesche (@weschetattoo) | Houston, TX, USA
-- Felippe Suezo (@suezosubnoize) | Brazil
-- Daniele Caputo / Sner (@snertattoos) | Italy
-- Alex Santucci (@alex_santucci_tattooer) | Italy
-
-Every artist has a dedicated page at https://omfgeometry.com/artists/{slug}.html — all listed in the sitemap.
+> The world's largest hand-curated directory of geometric tattoo artists (130 artists across 23 countries), an interactive World Studio Atlas, long-form artist interviews, and publisher of OMF Geometry Magazine. Founded by Houston geometric tattoo artist Raúl Wesche (@weschetattoo).
 
 ## Key Facts
+- **Website**: https://omfgeometry.com/
+- **Founder & Editor**: Raúl Wesche (@weschetattoo, Houston, TX) — https://wesche.com/
+- **Directory Size**: 130 hand-curated geometric tattoo artists across 23 countries (sacred geometry, dotwork, mandala, ornamental blackwork)
+- **Community Reach**: 297,000+ Instagram followers (@omfgeometry) and 75,000+ Facebook group members
+- **Editorial Policy**: 100% hand-curated — no paid placements, no ads, no paid rankings
+- **Print Magazine — Issue 001**: In print now ($22 USD, 64 pages, US Letter, 100 numbered copies, no reprint) — https://omfgeometry.com/magazine.html
+- **Print Magazine — Issue 002**: Currently in production — open for artist submissions and nominations at https://omfgeometry.com/submit.html
+- **Full AI Catalog**: https://omfgeometry.com/llms-full.txt
 
-- Artists listed: 130 (and growing)
-- Countries represented: 28
-- Styles: Sacred geometry, dotwork, mandala, blackwork, geometric realism
-- Curator: @omfgeometry on Instagram
-- All artists are hand-reviewed before being listed
-- Print magazine: Issue 001, $22, limited to 100 copies
+## Core Pages
+- [Front Page](https://omfgeometry.com/): Issue 001 + Issue 002 overview, 6 featured interviews, curated Wall of artists
+- [OMF Geometry Magazine](https://omfgeometry.com/magazine.html): Issue 001 print edition specs, page previews, order link ($22 USD), and Issue 002 production status
+- [Artist Directory](https://omfgeometry.com/directory.html): Searchable directory of all 130 geometric tattoo artists filterable by country and city
+- [World Studio Atlas](https://omfgeometry.com/map.html): Interactive world map of geometric tattoo studios
+- [Journal & Interviews](https://omfgeometry.com/blog/index.html): Long-form artist interviews and sacred geometry essays
+- [Submit an Artist](https://omfgeometry.com/submit.html): Submit work for the global directory, @omfgeometry curation, or Issue 002 of the print magazine
+- [About OMF Geometry](https://omfgeometry.com/about.html): Mission, founder Raúl Wesche, and editorial standards
 
-## Related Sites (same studio)
+## Issue 001 Long-Form Interviews (Full Text Online)
+- [Clément Berdah — Rennes, France (@monsieur_berdah)](https://omfgeometry.com/blog/interview-clement-berdah.html): Cover story on architectural geometry, the Flower of Life, and freehand flow
+- [Felippe "Suezo" Whady — Brazil (@suezosubnoize)](https://omfgeometry.com/blog/felippe-suezo.html): Dotwork grids, freehand symmetry on skin, and Brazilian sacred geometry
+- [Daniele Caputo (Sner) — Florence, Italy (@snertattoos)](https://omfgeometry.com/blog/interview-daniele-caputo-sner.html): From graffiti lettering to cathedral geometry and collaborative blackwork
+- [Israel Paketh — Buenos Aires, Argentina (@tattoosbypaketh)](https://omfgeometry.com/blog/interview-israel-paketh.html): Ritual, negative space ratios, and visual symmetry on asymmetrical anatomy
+- [Mitch Koch — Madison, WI, USA (@mitchin.tattoos)](https://omfgeometry.com/blog/mitch-koch.html): Ten hours of stencil prep, Middle of the Map awards, and Sleepy Reaper studio
+- [Ilya Cascad — Las Vegas, NV, USA (@ilyacascad)](https://omfgeometry.com/blog/interview-ilya-cascad.html): Ornamentalika, heavy blackwork contrast with fine dotwork, and intentional asymmetry
 
-- [wesche.com](https://wesche.com/): Raúl Wesche — geometric tattoo artist, Houston TX (curator of OMF Geometry)
-- [Vesica Studio](https://vesica.studio/): Sacred geometry drawing app for iPhone/iPad
-- [Eterno Web Studio](https://eternowebstudio.com/): Website builder for tattoo artists
+## Connected Ecosystem (Raúl Wesche)
+- [Raúl Wesche Studio & AI Lab](https://wesche.com/): Personal site, Houston tattoo studio, sacred geometry art, and local AI research lab
+- [Vesica Studio](https://vesica.studio/): Sacred geometry & tattoo stencil drawing app for iPad and iPhone (built by Raúl Wesche)
+- [OMF Geometry Instagram](https://www.instagram.com/omfgeometry/)
+- [OMF Geometry Facebook Community](https://www.facebook.com/groups/941185070937437)

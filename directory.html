@@ -17,17 +17,18 @@
   </script>
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
 <title>Geometric Tattoo Artist Directory — Browse by Country | OMF Geometry</title>
-<meta name="description" content="Browse 130 hand-picked geometric tattoo artists from 28 countries. Sacred geometry, dotwork, mandala, blackwork — filter by country, search by name or handle.">
+<meta name="description" content="Browse 130 hand-picked geometric tattoo artists from 23 countries. Sacred geometry, dotwork, mandala, blackwork — filter by country, search by name or handle.">
 <link rel="canonical" href="https://omfgeometry.com/directory.html">
+<link rel="alternate" type="text/plain" title="LLMs Context" href="https://omfgeometry.com/llms.txt">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="OMF Geometry">
 <meta property="og:title" content="Geometric Tattoo Artist Directory — Browse by Country | OMF Geometry">
-<meta property="og:description" content="Browse 130 hand-picked geometric tattoo artists from 28 countries. Sacred geometry, dotwork, mandala, blackwork — filter by country, search by name or handle.">
+<meta property="og:description" content="Browse 130 hand-picked geometric tattoo artists from 23 countries. Sacred geometry, dotwork, mandala, blackwork — filter by country, search by name or handle.">
 <meta property="og:image" content="https://omfgeometry.com/images/omf-og.png">
 <meta property="og:url" content="https://omfgeometry.com/directory.html">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Geometric Tattoo Artist Directory — Browse by Country | OMF Geometry">
-<meta name="twitter:description" content="Browse 130 hand-picked geometric tattoo artists from 28 countries. Sacred geometry, dotwork, mandala, blackwork — filter by country, search by name or handle.">
+<meta name="twitter:description" content="Browse 130 hand-picked geometric tattoo artists from 23 countries. Sacred geometry, dotwork, mandala, blackwork — filter by country, search by name or handle.">
 <meta name="twitter:image" content="https://omfgeometry.com/images/omf-og.png">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -102,7 +103,7 @@
       <div class="dir-hero__count">
         <b id="count">130</b>
         <div>Artists</div>
-        <div style="margin-top:18px"><b style="font-size:32px" id="countries">28</b></div>
+        <div style="margin-top:18px"><b style="font-size:32px" id="countries">23</b></div>
         <div>Countries</div>
       </div>
     </div>
@@ -1731,7 +1732,9 @@
       grid.innerHTML = filtered.map((a, i) => `
         <a class="dir-card" href="artists/${a.slug}.html">
           <div class="dir-card__media">
-            <img src="${a.image}" alt="${a.name}" loading="lazy">
+            ${a.image
+              ? `<img src="${a.image}" alt="${a.name}" loading="lazy">`
+              : `<div style="width:100%;height:100%;display:grid;place-items:center;background:linear-gradient(145deg,#181512,#0d0b09);font:italic 400 46px/1 var(--serif);color:var(--gilt);letter-spacing:0.04em">${(a.name||'OMF').slice(0,2).toUpperCase()}</div>`}
             <div class="dir-card__num">№ ${String(i+1).padStart(3,'0')}</div>
             <div class="dir-card__country">${a.country}</div>
           </div>
