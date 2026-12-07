@@ -2629,5 +2629,75 @@
     "featured": true,
     "image": "images/irene-reale.jpg",
     "gallery": []
+  },
+  {
+    "name": "Ornamentalika",
+    "slug": "ornamentalika",
+    "instagram": "ornamentalika",
+    "location": "TBD",
+    "country": "TBD",
+    "bio": "Geometric tattoo artist featured on @omfgeometry. Follow @ornamentalika on Instagram for more work.",
+    "styles": [
+      "geometric"
+    ],
+    "featured": true,
+    "image": "images/ornamentalika.jpg",
+    "gallery": []
+  },
+  {
+    "name": "Noksitattoo",
+    "slug": "noksitattoo",
+    "instagram": "noksitattoo",
+    "location": "TBD",
+    "country": "TBD",
+    "bio": "Geometric tattoo artist featured on @omfgeometry. Follow @noksitattoo on Instagram for more work.",
+    "styles": [
+      "geometric"
+    ],
+    "featured": true,
+    "image": "images/noksitattoo.jpg",
+    "gallery": []
+  },
+  {
+    "name": "Pieroba Tattoo",
+    "slug": "pieroba-tattoo",
+    "instagram": "pieroba_tattoo",
+    "location": "TBD",
+    "country": "TBD",
+    "bio": "Geometric tattoo artist featured on @omfgeometry. Follow @pieroba_tattoo on Instagram for more work.",
+    "styles": [
+      "geometric"
+    ],
+    "featured": true,
+    "image": "images/pieroba-tattoo.jpg",
+    "gallery": []
+  },
+  {
+    "name": "Francescogernone ",
+    "slug": "francescogernone",
+    "instagram": "francescogernone_",
+    "location": "TBD",
+    "country": "TBD",
+    "bio": "Geometric tattoo artist featured on @omfgeometry. Follow @francescogernone_ on Instagram for more work.",
+    "styles": [
+      "geometric"
+    ],
+    "featured": true,
+    "image": "images/francescogernone.jpg",
+    "gallery": []
+  },
+  {
+    "name": "Every",
+    "slug": "every",
+    "instagram": "every",
+    "location": "TBD",
+    "country": "TBD",
+    "bio": "Geometric tattoo artist featured on @omfgeometry. Follow @every on Instagram for more work.",
+    "styles": [
+      "geometric"
+    ],
+    "featured": true,
+    "image": "images/every.jpg",
+    "gallery": []
   }
 ]
