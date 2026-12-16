@@ -1,6 +1,6 @@
 [
   {
-    "name": "Cle\u0301ment Berdah \ud83d\udc22\u2b50\ufe0f",
+    "name": "Clément Berdah 🐢⭐️",
     "slug": "monsieur-berdah",
     "instagram": "monsieur_berdah",
     "location": "Rennes, France",
@@ -80,7 +80,7 @@
     ]
   },
   {
-    "name": "\u2022 P O O N O S. I N K \u2022",
+    "name": "• P O O N O S. I N K •",
     "slug": "poonos-ink",
     "instagram": "poonos.ink",
     "location": "Bristol, United Kingdom",
@@ -160,7 +160,7 @@
     ]
   },
   {
-    "name": "\u2022Ma\u0304N\u0111a\u0302la\u0328Ma\u0308Ke\u0304R\u2022",
+    "name": "•MāNđâląMäKēR•",
     "slug": "pastorelli-tattoo",
     "instagram": "pastorelli_tattoo",
     "location": "South Florida, United States",
@@ -221,7 +221,7 @@
     "name": "Jakabtattoo",
     "slug": "jakabtattoo",
     "instagram": "jakabtattoo",
-    "location": "Pilisv\u00f6r\u00f6sv\u00e1r, Hungary",
+    "location": "Pilisvörösvár, Hungary",
     "country": "Hungary",
     "bio": "Geometric tattoo artist featured on @omfgeometry. Follow @jakabtattoo on Instagram for more work.",
     "styles": [
@@ -316,7 +316,7 @@
     ]
   },
   {
-    "name": "\u0ad0 Da Ne \u0ad0",
+    "name": "ૐ Da Ne ૐ",
     "slug": "psydala",
     "instagram": "psydala",
     "location": "Germany",
@@ -395,7 +395,7 @@
     ]
   },
   {
-    "name": "Raimundo Rami\u0301rez",
+    "name": "Raimundo Ramírez",
     "slug": "raimundo-ramirez",
     "instagram": "raimundo_ramirez",
     "location": "Blanes, Spain",
@@ -495,7 +495,7 @@
     ]
   },
   {
-    "name": "\ud83d\udd49DEVOTION TATTOO FAMILY\ud83d\udd49",
+    "name": "🕉DEVOTION TATTOO FAMILY🕉",
     "slug": "patrick-bressan-tattoo",
     "instagram": "patrick.bressan.tattoo",
     "location": "Italy",
@@ -535,7 +535,7 @@
     ]
   },
   {
-    "name": "Seth Arcane \u2022 Dotwork Tattoo Artist",
+    "name": "Seth Arcane • Dotwork Tattoo Artist",
     "slug": "setharcane",
     "instagram": "setharcane",
     "location": "London, United Kingdom",
@@ -2698,6 +2698,62 @@
     ],
     "featured": true,
     "image": "images/every.jpg",
+    "gallery": []
+  },
+  {
+    "name": "Marcodots",
+    "slug": "marcodots",
+    "instagram": "marcodots",
+    "location": "TBD",
+    "country": "TBD",
+    "bio": "Geometric tattoo artist featured on @omfgeometry. Follow @marcodots on Instagram for more work.",
+    "styles": [
+      "geometric"
+    ],
+    "featured": true,
+    "image": "images/marcodots.jpg",
+    "gallery": []
+  },
+  {
+    "name": "Juleskennedyphoto",
+    "slug": "juleskennedyphoto",
+    "instagram": "juleskennedyphoto",
+    "location": "TBD",
+    "country": "TBD",
+    "bio": "Geometric tattoo artist featured on @omfgeometry. Follow @juleskennedyphoto on Instagram for more work.",
+    "styles": [
+      "geometric"
+    ],
+    "featured": true,
+    "image": "images/juleskennedyphoto.jpg",
+    "gallery": []
+  },
+  {
+    "name": "Sannztattoo",
+    "slug": "sannztattoo",
+    "instagram": "sannztattoo",
+    "location": "TBD",
+    "country": "TBD",
+    "bio": "Geometric tattoo artist featured on @omfgeometry. Follow @sannztattoo on Instagram for more work.",
+    "styles": [
+      "geometric"
+    ],
+    "featured": true,
+    "image": "images/sannztattoo.jpg",
+    "gallery": []
+  },
+  {
+    "name": "Mat Le Black",
+    "slug": "mat-le-black",
+    "instagram": "mat_le_black",
+    "location": "TBD",
+    "country": "TBD",
+    "bio": "Geometric tattoo artist featured on @omfgeometry. Follow @mat_le_black on Instagram for more work.",
+    "styles": [
+      "geometric"
+    ],
+    "featured": true,
+    "image": "images/mat-le-black.jpg",
     "gallery": []
   }
 ]
