@@ -2769,5 +2769,33 @@
     "featured": true,
     "image": "images/start.jpg",
     "gallery": []
+  },
+  {
+    "name": "Nikytattooer",
+    "slug": "nikytattooer",
+    "instagram": "nikytattooer",
+    "location": "TBD",
+    "country": "TBD",
+    "bio": "Geometric tattoo artist featured on @omfgeometry. Follow @nikytattooer on Instagram for more work.",
+    "styles": [
+      "geometric"
+    ],
+    "featured": true,
+    "image": "images/nikytattooer.jpg",
+    "gallery": []
+  },
+  {
+    "name": "   Ether   ",
+    "slug": "ether",
+    "instagram": "___ether___",
+    "location": "TBD",
+    "country": "TBD",
+    "bio": "Geometric tattoo artist featured on @omfgeometry. Follow @___ether___ on Instagram for more work.",
+    "styles": [
+      "geometric"
+    ],
+    "featured": true,
+    "image": "images/ether.jpg",
+    "gallery": []
   }
 ]
